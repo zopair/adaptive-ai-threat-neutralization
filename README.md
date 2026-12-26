@@ -70,7 +70,7 @@ Requirements: Python 3.11 or newer. Runtime uses only the Python standard librar
 git clone https://github.com/zopair/adaptive-ai-threat-neutralization.git
 cd adaptive-ai-threat-neutralization
 python -m unittest discover -s tests -v
-python examples/simulate_session.py
+python -m examples.simulate_session
 ```
 
 No network access, API key, external service, or paid dependency is required to run the current prototype.
