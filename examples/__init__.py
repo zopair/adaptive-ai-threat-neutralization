@@ -1,0 +1,1 @@
+"""Safe demonstration scripts."""
