@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "adaptive-ai-threat-neutralization"
+version = "0.1.0"
+description = "Adaptive deception and safe containment for AI-driven threats"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { file = "LICENSE" }
+authors = [{ name = "ALY HUSSEIN ZOPAIR" }]
+dependencies = []
+
+[tool.setuptools]
+packages = ["aatn"]
